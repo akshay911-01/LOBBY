@@ -29,3 +29,7 @@ class User(Base):
         Boolean,
         default=False
     )
+    password_hash: Mapped[str] = mapped_column(
+        String(255),
+        nullable=False
+    )
